@@ -24,6 +24,7 @@ MediPredict AI is a lightweight, user-friendly web application that predicts the
 
 
 📦 Installation & Setup
+
 git clone https://github.com/yourusername/MediPredict-AI.git
 cd MediPredict-AI
 pip install -r requirements.txt
